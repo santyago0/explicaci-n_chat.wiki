@@ -94,3 +94,6 @@ Finalmente, el conjunto `D` tiene las distancias más cortas desde `A` a todos l
 - `D[H] = 50`
 
 Por lo tanto, los caminos mínimos desde `A` a todos los nodos están dados por estas distancias.
+
+![image](https://github.com/user-attachments/assets/ae2651df-c587-42f0-90d1-ee7dfc4e6ef4)
+
