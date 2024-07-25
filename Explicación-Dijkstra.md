@@ -1,4 +1,7 @@
 # Dijkstra
+
+![Imagen de WhatsApp 2024-07-24 a las 22 06 19_2709e8cf](https://github.com/user-attachments/assets/3f458033-4f55-45d6-ae2f-50100f4258fb)
+
 El algoritmo en la imagen es el algoritmo de Dijkstra para encontrar el camino más corto en un grafo desde un nodo fuente hasta todos los demás nodos. Aquí te explico el algoritmo paso a paso y hago una prueba de escritorio con el grafo proporcionado:
 
 ### Algoritmo de Dijkstra
