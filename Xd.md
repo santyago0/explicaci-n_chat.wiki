@@ -17,13 +17,13 @@ Gracias por la aclaración sobre las aristas del grafo dirigido. Ahora, vamos a 
 - $\( \text{Seleccionamos} \ v = I \) (mínimo \(D\))$
 - $\( C = \{B, C, D, E, F, G, H\} \)$
 - $\( S = \{A, I\} \)$
-- $\( D[E] = 15 \) (de \(A\) a \(I\) y de \(I\) a \(E\))$
+- $\( D[E] = 15 \)$ (de $\(A\)$ a $\(I\)$ y de $\(I\)$ a $\(E\))$
 
 ### Iteración 2
 - $\( \text{Seleccionamos} \ v = E \) (mínimo \(D\))$
 - $\( C = \{B, C, D, F, G, H\} \)$
 - $\( S = \{A, I, E\} \)$
-- $\( D[F] = 20 \) (de \(A\) a \(I\), de \(I\) a \(E\) y de \(E\) a \(F\))$
+- $\( D[F] = 20 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$ y de $\(E\)$ a $\(F\))$
 
 ### Iteración 3
 - $\( \text{Seleccionamos} \ v = F \) (mínimo \(D\))$
@@ -31,20 +31,20 @@ Gracias por la aclaración sobre las aristas del grafo dirigido. Ahora, vamos a 
 - $\( S = \{A, I, E, F\} \)$
 - $\( D[A] = 0 \)$ (ya es mínimo)
 - $\( D[E] = 15 \)$ (ya es mínimo)
-- $\( D[G] = 35 \) (de \(A\) a \(I\), de \(I\) a \(E\), de \(E\) a \(F\) y de \(F\) a \(G\))$
+- $\( D[G] = 35 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$, de $\(E\)$ a $\(F\)$ y de $\(F\)$ a $\(G\))$
 
 ### Iteración 4
 - $\( \text{Seleccionamos} \ v = G \) (mínimo \(D\))$
 - $\( C = \{B, C, D, H\} \)$
 - $\( S = \{A, I, E, F, G\} \)$
 - $\( D[F] = 20 \)$ (ya es mínimo)
-- $\( D[D] = 40 \) (de \(A\) a \(I\), de \(I\) a \(E\), de \(E\) a \(F\), de \(F\) a \(G\) y de \(G\) a \(D\))$
+- $\( D[D] = 40 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$, de $\(E\)$ a $\(F\)$, de $\(F\)$ a $\(G\)$ y de $\(G\)$ a $\(D\))$
 
 ### Iteración 5
 - $\( \text{Seleccionamos} \ v = D \) (mínimo \(D\))$
 - $\( C = \{B, C, H\} \)$
 - $\( S = \{A, I, E, F, G, D\} \)$
-- $\( D[C] = 45 \) (de \(A\) a \(I\), de \(I\) a \(E\), de \(E\) a \(F\), de \(F\) a \(G\), de \(G\) a \(D\) y de \(D\) a \(C\))$
+- $\( D[C] = 45 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$, de $\(E\)$ a $\(F\)$, de $\(F\)$ a $\(G\)$, de $\(G\)$ a $\(D\)$ y de $\(D\)$ a $\(C\))$
 - $\( D[G] = 35 \)$ (ya es mínimo)
 
 ### Iteración 6
@@ -59,7 +59,7 @@ Gracias por la aclaración sobre las aristas del grafo dirigido. Ahora, vamos a 
 - $\( C = \{H\} \)$
 - $\( S = \{A, I, E, F, G, D, B, C\} \)$
 - $\( D[C] = 45 \)$ (ya es mínimo)
-- $\( D[H] = 50 \) (de \(A\) a \(I\), de \(I\) a \(E\), de \(E\) a \(F\), de \(F\) a \(G\), de \(G\) a \(D\), de \(D\) a \(C\) y de \(C\) a \(H\))$
+- $\( D[H] = 50 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$, de $\(E\)$ a $\(F\)$, de $\(F\)$ a $\(G\)$, de $\(G\)$ a $\(D\)$, de $\(D\)$ a $\(C\)$ y de $\(C\)$ a $\(H\))$
 
 ### Iteración 8
 - $\( \text{Seleccionamos} \ v = H \) (mínimo \(D\))$
@@ -94,4 +94,4 @@ Gracias por la aclaración sobre las aristas del grafo dirigido. Ahora, vamos a 
 
 De acuerdo con el grafo proporcionado,
 
- este es el recorrido del algoritmo de Dijkstra y los valores intermedios de $\(C\), \(S\), \(v\) y \(D\)$.
+ este es el recorrido del algoritmo de Dijkstra y los valores intermedios de $\(C\)$, $\(S\)$, $\(v\)$ y $\(D\)$.
