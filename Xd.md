@@ -44,7 +44,7 @@ Gracias por la aclaración sobre las aristas del grafo dirigido. Ahora, vamos a 
 - $\( \text{Seleccionamos} \ v = D \) (mínimo \(D\))$
 - $\( C = \{B, C, H\} \)$
 - $\( S = \{A, I, E, F, G, D\} \)$
-- $\( D[C] = 45 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$, de $\(E\)$ a $\(F\)$, de $\(F\)$ a $\(G\)$, de $\(G\)$ a $\(D\)$ y de $\(D\)$ a $\(C\))$
+- $\( D[C] = 45 \)$ (de $\(A\)$ a $\(I\)$, de $\(I\)$ a $\(E\)$, de $\(E\)$ a $\(F\)$, de $\(F\)$ a $\(G\)$, de $\(G\)$ a $\(D\)$ y de $\(D\)$ a $\(C\)$)
 - $\( D[G] = 35 \)$ (ya es mínimo)
 
 ### Iteración 6
