@@ -1,1 +1,1 @@
-Welcome to the explicaci-n_chat wiki!
+Explicaciones de los algoritmos de la prueba de análisis
