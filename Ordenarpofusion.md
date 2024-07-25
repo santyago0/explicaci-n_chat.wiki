@@ -1,4 +1,4 @@
-#Ordenarporfusion
+# Ordenarporfusion
 Para explicar el algoritmo de ordenamiento por fusión (merge sort) y realizar una prueba de escritorio con el vector dado, sigamos los pasos detalladamente.
 
 ### Algoritmo de Ordenamiento por Fusión
